@@ -285,6 +285,7 @@ Filed a request using these tools? Let us know how it went! Success stories help
 - **MuckRock's cloneable Flock request** (items 10-12 in our templates build on its proven wording): https://www.muckrock.com/foi/california-52/flock-safety-and-alpr-data-and-policies-200784/
 - **EFF Data Driven** - what 12M+ Flock search logs revealed: https://www.eff.org/pages/what-we-learned
 - **Have I Been Flocked** - Flock audit-log field reference: https://haveibeenflocked.com/about/audit-logs
+- **ALPR Log Cleaner** - strips names and other personal details out of a Flock audit log before you post it (runs offline, MIT): https://github.com/nedwalsch/alpr-log-cleaner
 - **Rural Privacy Coalition** - request-filing guide: https://ruralprivacy.org/filing-public-info-requests
 - **DocumentCloud** - Document analysis and sharing
 - **National Freedom of Information Coalition**: https://www.nfoic.org/
